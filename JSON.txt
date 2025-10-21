@@ -1,0 +1,24 @@
+
+Etiquetas semánticas
+header = encabezado
+main = contenido principal
+section = sección 
+article = un bloque de contenido 
+footer = pie de pagina 
+h1 = títulos
+p = párrafos 
+
+estas son las que le dan estructura a la pagina para que se pueda entender fácilmente.
+
+
+
+
+METAETIQUETAS
+no se ven como tal en la pagina y sirven para que los buscadores sepan de que trata la pagina
+
+
+
+OPEN GRAPH
+sirve para la red social sepa un poco de que va la pagina web y al momento de compartirla no se envie un link plano sino que se mande con una tarjeta con el link , una pequeña descripción , y una imagen.
+
+

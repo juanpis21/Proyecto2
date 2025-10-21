@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Artículos sobre desarrollo web y tecnología">
+  <meta name="keywords" content="artículos, blog, desarrollo web, programación, tecnología">
+  <meta name="author" content="Juan Pablo Becerra Orjuela">
+  <meta property="og:title" content="Juan Pablo Becerra | Artículos">
+  <meta property="og:description" content="Artículos sobre desarrollo web y tecnología escritos por Juan Pablo Becerra">
+  <meta property="og:type" content="blog">
+  <title>Artículos - Juan Pablo Becerra</title>
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>Juan Pablo Becerra</h1>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="proyectos.html">Proyectos</a></li>
+        <li><a href="articulos.html">Articulos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Contacto</h1>
+      <p>¿Tienes un proyecto en mente? Hablemos</p>
+    </section>
+
+    <div class="contact-container">
+      <section class="contact-form">
+        <h2>Contáctame</h2>
+        <p>Si tienes alguna pregunta escríbeme.</p>
+
+        <form action="#" method="post">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com" required>
+
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Juan Pablo Becerra Orjuela — Todos los derechos reservados.</p>
+  </footer>
+  <button class="theme-toggle" id="theme-toggle" aria-label="Cambiar modo oscuro/claro">
+        <i id="theme-icon" class="fas fa-moon"></i>
+    </button>
+
+    <script src="js.js"></script>
+</body>
+</html>
